@@ -193,7 +193,7 @@ function createTarget(type) {
       target.remove();
       clearInterval(moveInterval);
     }
-  }, 1000);
+  }, 1500);
 }
 
 function endGame() {
