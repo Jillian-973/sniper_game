@@ -1,0 +1,101 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    display: flex  ;
+    justify-content: center;
+    align-items: center;   
+    height: 100vh;
+    background-image: url('assets/background.png');
+    background-size: cover;
+    background-position: bottom;
+    
+}
+#menu {
+    width: 200px;
+    background-color: #3c4537c7;
+    color: white;
+    padding: 15px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 30%;
+    text-align: center;
+
+}
+.button {
+    background-color: #65d631;
+    color: white;
+    padding: 10px 20px;
+    margin: 5px 3px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    width: 50%;
+    max-width: 120px;
+}
+#game-container {
+    width: 90%;
+    height: 99%;
+    
+    display: flex;
+    flex-direction: column;
+    
+}
+#info {
+    display: flex;
+    margin: 20px 0 20px 0;
+    justify-content: space-between;
+
+    width: 100%;
+    
+    color: rgb(0, 0, 0);
+    align-items: baselines;
+    text-align: center;
+}
+    #score_board, #timer_board, #max_score {
+        width: 30%;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        p{
+            margin: 3px 10px;
+        }
+}
+#game_canvas {
+   border-color: rgb(0, 0, 0);
+    border-width: 2px;
+    border: solid;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    backdrop-filter: contrast(150%);
+    cursor: crosshair;
+    height: 85%;
+    
+}
+
+#health_bar{
+    padding: 10px;
+    img{
+        height: 20px;
+    }
+}
+#end-screen{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    width: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    background-image: url('assets/canvas.png');
+    background-size: auto 95%;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: rgb(0, 0, 0);
+    font-size: 24px;
+}

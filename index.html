@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div id="menu">
+        <h1>Sniper game</h1>
+        <p>high score :</p>
+        <div id="best_score"></div>
+        <a class="button" id="start">Start Game</a>
+        <a class="button" id="option">Option</a>
+        <a class="button" id="exit">Exit</a>
+
+    </div>
+    <div id="game-container">
+        <div id="info">
+            <div id="health_bar">
+                <img id="heart1" src="assets/coeur.png" alt="coeur">
+                <img id="heart2" src="assets/coeur.png"alt="coeur">
+                <img id="heart3" src="assets/coeur.png" alt="coeur">
+            </div>
+            <div id="score_board">
+                <p>Score :</p>
+                <div id="score">0</div>
+            </div>
+            <div id="max_score">
+                <p>Max score :</p>
+                <div id="max_score_value">0</div>
+            </div>
+            <div id="timer_board">
+                <p>Time Left :</p>
+                <div id="timer">60</div>
+            </div>
+        </div>
+        <div id="game_canvas">
+            
+        </div>
+    </div>
+    <div id="end-screen">
+        
+        <h1>Game Over</h1>
+        <p>Final Score: <span id="final-score">0</span></p>
+        <p>Max Score: <span id="max-score">0</span></p>
+        <a class="button" id="restart">Restart</a>
+    </div>
+</body>
+<script src="script.js"></script>
+
+</html>
